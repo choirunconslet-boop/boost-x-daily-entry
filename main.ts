@@ -32,6 +32,14 @@ if (typeof parsed !== 'object' || parsed === null || !Array.isArray((parsed as {
   process.exit(1);
 }
 
+// The bounty takes 1 to 4 posts: an empty list names no entry, and a list
+// of more than 4 is refused even where some of them repeat.
+const posts = (parsed as { posts: unknown[] }).posts;
+if (posts.length < 1 || posts.length > 4) {
+  console.error(`POSTS.json must name 1 to 4 posts, found ${posts.length}`);
+  process.exit(1);
+}
+
 mkdirSync(OUTPUT_DIR, { recursive: true });
 try {
   copyFileSync(postsPath, join(OUTPUT_DIR, 'POSTS.json'));
