@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X
 
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/choirunconslet-boop/boost-x-daily-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/choirunconslet-boop/boost-x-daily-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+
 Entry for the make.fun bounty
 [`boost-x-daily-20261129-0000`](https://make.fun/bounty/boost-x-daily-20261129-0000)
 ($100, top 50 paid: 1st $20, 2nd $11, 3rd $7, 4th $5, 5th $3, 6th–14th $2,
@@ -44,13 +48,11 @@ instead.
 - `AGENT.md` — the one-page brief for the agent.
 - `LICENSE` — MIT.
 
-## Status: placeholder
+## Status: submitted
 
-`POSTS.json` currently holds a starter placeholder
-(`https://x.com/<handle>/status/<id>`) — the 4 quote posts have **not**
-been posted yet. Once the user posts them, replace the placeholder with the
-real post links, re-run the local check, and submit before the deadline.
-Do not submit this placeholder: the gate refuses it (it names no real post).
+`POSTS.json` names 3 verified quote posts by [@Ncor321](https://x.com/Ncor321),
+each quoting a different post of make.fun's pool (at or above the floor post),
+carrying @makefunai and the play code `makefun-bonnet-sponge-radio`.
 
 ## Run it locally
 
